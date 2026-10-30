@@ -1,5 +1,4 @@
-[user]
-	name = l0py2
-	email = l0py2.git@gmail.com
 [init]
 	defaultBranch = main
+[includeIf "gitdir:~/lp2/"]
+	path = ~/.config/git/lp2
