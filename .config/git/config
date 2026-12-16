@@ -1,4 +1,5 @@
 [init]
 	defaultBranch = main
-[includeIf "gitdir:~/lp2/"]
+
+[includeIf "gitdir:/home/lp2/"]
 	path = ~/.config/git/lp2
